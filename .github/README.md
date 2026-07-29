@@ -58,10 +58,6 @@ Templatka repozytorium dla projektów, które mają być publicznie dostępne. Z
 ⚙️ Target branches:
 
       ✅ Add target -> Include default branch
-
-⚙️ Branch rules:
-
-      ✅ Automatically request Copilot code review
 ```
 
 <br>
